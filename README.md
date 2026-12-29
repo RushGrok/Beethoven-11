@@ -4,9 +4,9 @@ Beethoven 11 is a purpose-driven jet engine for a small aircraft that cruises at
 
 It starts from the current Beethoven No. 8 engine, the fixed combined assembly [`turbojet_complete_assembly_fixed.stl`](https://github.com/RushGrok/JetEngineDesignProjectOpenSource/blob/main/Hardware/assembly/turbojet_complete_assembly_fixed.stl) in [Beethoven No. 8](https://github.com/RushGrok/JetEngineDesignProjectOpenSource).
 
-No Beethoven 11 model has been started. This repository holds the planned changes from the current engine.
+The full-size bare casing and the variable convergent-divergent nozzle are in [cad/](cad/). Each part is its own STEP file. The script that builds them is [cad/build_casing_nozzle.py](cad/build_casing_nozzle.py).
 
-The full list is in [beethoven_11_improvements.txt](beethoven_11_improvements.txt).
+The December 29 change list, including the call decisions, is [Beethoven-11-change-list.txt](Beethoven-11-change-list.txt). The earlier list is [beethoven_11_improvements.txt](beethoven_11_improvements.txt).
 
 ## Planned changes
 

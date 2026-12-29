@@ -1,0 +1,110 @@
+BEETHOVEN 11 - CHANGE LIST (Dec 29, 2026)
+=========================================
+Goal: purpose-built turbojet for a small Mach 2 cruise aircraft (SR-71 mission class),
+starting from Beethoven No. 8 (turbojet_complete_assembly_fixed.stl).
+Change list only - no CAD model or GitHub changes until Colton asks.
+
+Repo:      https://github.com/RushGrok/Beethoven-11
+Base:      https://github.com/RushGrok/JetEngineDesignProjectOpenSource
+Live sim:  https://rushgrok.github.io/JetEngineDesignProjectOpenSource/simulation.html
+
+Sources: senior turbojet engine engineer (SE) and turbojet cad (CAD).
+Dimensions in inches, with mm in brackets for CAD/code.
+
+------------------------------------------------------------
+OPEN - COLTON TO DECIDE (the two lists disagree)
+------------------------------------------------------------
+A. Compressor
+   SE:  9 stages on two shafts, working split 2 LP + 7 HP (confirm), ~9-10:1 OPR at ~1.3/stage.
+        Turbine 3 stages: 2 HP drive the 7-stage spool, 1 LP drives the 2-stage spool.
+   CAD: keep No. 8's 5 stages; two-spool 4 LP + 5 HP (~10:1) is only a suggestion.
+B. Variable rows
+   SE:  variable IGV row + 2 variable stator rows.
+   CAD: front 3 existing stator rows variable; stage 4/5 stators fixed.
+C. Bleed / bypass
+   SE:  tap after stage 5 (stage 4 OK), route outside to the afterburner
+        (stall margin, liner cooling, AB air); open mainly at low RPM / high inlet temp.
+   CAD: keep J58-style tap after stage 4 (Z 9.74-10.22 in [247.45-259.45 mm]), six outside
+        tubes, return after last turbine rotor (Z 18.56-18.87 in [471.4-479.4 mm]).
+D. Sim status
+   SE says no steady point / no thrust at defaults; CAD says that is now fixed.
+
+------------------------------------------------------------
+AGREED CHANGES
+------------------------------------------------------------
+1. Variable geometry actuation
+   - ONE actuator, cam/linkage giving each variable row its own angle.
+   - ~30-40 deg closed at idle, opening to ~0 deg at full power, scheduled on corrected RPM.
+   - Rear stators fixed; remove stage 4/5 unison rings, levers and pins.
+   - Rotor blades stay fixed pitch.
+   - Existing control (for reference): grooved capstan, two arms per station, outer unison
+     ring, side lever/pinion, +/-20 deg travel.
+
+2. Nozzle - variable convergent-divergent (de Laval)
+   - Replaces convergent 7-petal / 6-seal nozzle at Z 32.48-34.84 in [825-885 mm].
+   - Old exit: dry R 2.60 in [66 mm], 21.2 sq in [13,685 mm2];
+               AB R 3.07 in [78 mm], 29.6 sq in [19,113 mm2].
+   - Keep variable throat, add divergent flaps; schedule throat and exit together.
+   - A9/A8 up to ~1.7 (1.69 at gamma 1.4, 1.72 hot); exit ~50.4 sq in [~32,500 mm2],
+     R ~4.0 in [~102 mm]; half-angle 10-15 deg (sim uses 12 deg).
+   - Sim at Mach 2: 6,848 N (1,540 lbf) C-D vs 6,188 N (1,391 lbf) convergent;
+     exit Mach 1.97, A9/A8 1.70.
+
+3. Mach 2 inlet
+   - SR-71-style: translating spike (or translating ramp for a side inlet) that moves aft
+     as speed rises to place the shock system, plus spill/bypass doors.
+
+4. Afterburner
+   - Keep revised AB: lengthened casing, perforated liner, two-ring V-gutter, centerbody.
+   - Check spray bars and igniters are complete and clear the new nozzle.
+   - Do NOT lengthen/stretch it until a length is chosen.
+
+5. Bleed tube routing
+   - Clean up once the stage 4/5 rings are gone (tap location per item C).
+
+------------------------------------------------------------
+CARRY-OVER ITEMS FROM NO. 8
+------------------------------------------------------------
+- Stage 4 and 5 rotors differ.
+- Turbine nozzle guides stop at R 2.60 in [66 mm], inner passage open - investigate, don't change unless asked.
+- Casing ends at Z 22.43 in [569.8 mm]; nozzle runs to Z 34.84 in [885 mm].
+- Engine top stays OPEN unless asked (closed top gets stamp "Made by Colton Sullivan").
+- Combustor flame holders not built; no ignition geometry unless asked.
+- Fan stays ditched.
+
+------------------------------------------------------------
+NEW CONCERNS FROM SIM WORK
+------------------------------------------------------------
+- Turbine heat: sim TIT ~1,370-1,570 K vs ~1,200-1,250 K for uncooled small Inconel blades.
+  Needs blade cooling, better alloy, or a TIT cap.
+- ~35,400 RPM at Mach 2 needs a mechanical stress check.
+- Airflow ~4 kg/s (8.8 lb/s) static, ~10 kg/s (22 lb/s) at Mach 2 (corrected ~2.2 kg/s),
+  assuming clean inlet capture.
+- Nozzle pressure ratio: static stand peaks ~2.0-2.3 (low-supersonic exit); a true Mach 2
+  exit needs NPR ~7.8 from flight ram air.
+- Current blade heights: compressor rotors 2.72/2.44/2.17/1.89/1.61 in [69/62/55/48/41 mm]
+  (hub R 1.02->1.65 in [26->42 mm], tip R 3.74->3.27 in [95->83 mm]);
+  turbine rotors 1.61/1.89/2.17 in [41/48/55 mm].
+
+------------------------------------------------------------
+SUGGESTED ORDER
+------------------------------------------------------------
+1. Variable stators on one actuator
+2. C-D nozzle
+3. Mach 2 inlet
+4. AB fuel and ignition check against new nozzle
+5. Bleed routing cleanup
+6. Carry-over items and turbine cooling
+
+Rules: dimensions to Colton in inches (mm only for CAD/code); don't stretch or cut parts to force a fit.
+
+------------------------------------------------------------
+DECISIONS FROM DEC 29 CALL
+------------------------------------------------------------
+- Compressor: 9 stages.
+- Bleed: tap after stage 4 (J58-style), feeding the afterburner.
+- Full size, not a model. NO scaling of parts - redesign everything at real size, starting with the casing.
+
+CAD FILE RULES
+1. One STEP file for the overall assembly, plus a detailed CAD file for each part
+   (with a per-part STL, so every file stays under GitHub's 100 MB limit).
