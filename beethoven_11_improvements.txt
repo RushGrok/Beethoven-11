@@ -1,0 +1,104 @@
+Beethoven 11 — changes from the current engine
+Made by Colton Sullivan
+December 28, 2026
+
+Purpose
+Beethoven 11 is a purpose-driven jet engine for a small aircraft that cruises at Mach 2, in the same class of mission as the SR-71. It starts from the current Beethoven No. 8 engine: the fixed combined assembly on GitHub, turbojet_complete_assembly_fixed.stl.
+
+This is a list of changes. No model has been started.
+
+Beethoven 5, a jet engine whose purpose is to supply electricity, is separate and is not covered here.
+
+
+1. Cut the variable stator vanes from five rows to three
+
+The current compressor has variable stator control on all five stages.
+
+Change: keep variable stators on the front three compressor stages, and make the stage 4 and stage 5 stators fixed.
+
+That drops three variable rows if you count from the other end, and it leaves three variable rows. Two variable rows is the other end of the range you named. Three is the better production choice for this engine: the front stages are the ones that stall at low corrected speed, and three rows cover that without five sets of rings, levers, and pins.
+
+Drive the three remaining rows from one actuator, with a cam or linkage that sets each row to its own angle. Do not give each row its own controller.
+
+Remove the stage 4 and stage 5 unison rings, levers, and pins. Those are the rings that had to be routed around the outside bypass tubes. With those controls gone, the bypass can be simplified later.
+
+Leave the rotor blades as they are in this change. The vanes that pivot are the stators.
+
+
+2. Make the exhaust nozzle a variable nozzle that can go through Mach 1
+
+The current hot side already has a variable exhaust nozzle, but it only changes the throat. It is a convergent petal nozzle, seven petals and six seals, from Z = 825 mm to Z = 885 mm.
+
+- Dry, closed: exit radius 66.0 mm, exit area 13,685 mm².
+- Afterburning, open: exit radius 78.0 mm, exit area 19,113 mm².
+
+Both positions are convergent. A convergent nozzle can choke, but it cannot expand the exhaust to supersonic speed. That is not enough for Mach 1 and higher.
+
+Change: replace that nozzle with a variable convergent-divergent nozzle.
+
+- Keep a variable throat, closed for dry running and open for afterburning.
+- Add a variable diverging section behind the throat, so the exhaust can expand and leave faster than sound.
+- Schedule the throat and the exit together: smaller throat and a modest exit for dry subsonic flight, larger throat and a larger exit area for afterburning and for Mach 1 and above.
+- Keep the petals and seals as the moving parts, and add the divergent flaps behind them.
+
+Do not lengthen the afterburner as part of this change. The afterburner length stays as it is until a length is settled.
+
+
+3. Give the inlet a Mach 2 intake
+
+The current front end is an inlet diffuser sized for the display engine. At Mach 2 the air arrives supersonic, and a plain diffuser will not slow it to the subsonic speed the compressor needs without a large loss.
+
+Change: add a supersonic inlet ahead of the compressor, of the same kind the SR-71 used: a translating spike, or a translating ramp if the installation is a side inlet.
+
+- At low speed the spike or ramp is forward, and the inlet is open.
+- As speed rises through Mach 1 and on toward Mach 2, the spike or ramp moves to place the shock system so the flow is slowed in steps and reaches the compressor subsonic.
+- Add spill or bypass doors so extra air that the engine cannot swallow can leave the inlet instead of pushing the shock out.
+
+This is the change that lets the engine use the air at Mach 2. The nozzle change lets the exhaust leave at supersonic speed. Both are needed.
+
+
+4. Keep the afterburner, and finish its fuel and ignition
+
+Mach 2 cruise on an engine of this type needs an afterburner, at least to accelerate through Mach 1 and to hold the high-speed condition.
+
+The revised afterburner is already in the hot side: lengthened casing, perforated liner, two-ring V-gutter flame holder, and centerbody. The combined assembly includes afterburner fuel and igniters.
+
+Change for Beethoven 11: keep that afterburner, and check that the spray bars and igniters are complete and clear of the new nozzle. Do not stretch the afterburner until a length is chosen.
+
+
+5. Keep the outside bypass, and retune it for the Mach 2 engine
+
+The current bypass taps after compressor stage 4, runs in six outside tubes, and returns ahead of the afterburner. The tubes were moved out to clear the stage 4 and stage 5 control rings.
+
+Change: keep the bypass. After the stage 4 and stage 5 controls are removed, the tubes no longer have to clear those rings, so the routing can be cleaned up. Do not move the tap unless you decide to.
+
+The bypass is there for compressor stall margin, liner cooling, and air for the afterburner. Those jobs still matter on the Mach 2 engine.
+
+
+6. Carry these open items from Beethoven No. 8
+
+These are already known on the current engine. They should be settled before Beethoven 11 is treated as a running design.
+
+- The stage 4 and stage 5 rotors are different. That is flagged on the assembly notes.
+- The turbine nozzle guides stop at a 66 mm radius, and the passage inside that radius is open, so gas can miss the vanes. You said not to change the guides, only to look into it. They stay unchanged unless you ask.
+- The simulation does not find a steady point with its default inputs, and it does not report thrust.
+- The outside casing ends at Z = 569.8 mm. The nozzle runs on to Z = 885 mm.
+- The top of the engine is still open. Leave it open unless you ask to close it.
+- Combustor flame holders are not built. Do not add ignition geometry unless you ask.
+
+
+7. What this list does not do
+
+- It does not start a CAD model.
+- It does not change Beethoven No. 8 on GitHub.
+- It does not start Beethoven 5.
+
+
+Suggested order
+
+1. Reduce the variable stators to three front rows on one actuator, and fix stages 4 and 5.
+2. Replace the convergent nozzle with a variable convergent-divergent nozzle.
+3. Add the Mach 2 inlet.
+4. Check the afterburner fuel and ignition against the new nozzle.
+5. Clean up the bypass after the rear stator controls are gone.
+6. Settle the carried-over items above.
