@@ -1,0 +1,783 @@
+{
+  "units_note": "All reported dimensions are inches. CAD files are millimetres.",
+  "engine": {
+    "spool": "single-spool, one main shaft, 9 compressor stages, 3 turbine stages",
+    "casing_length_in": 164.87306846747148,
+    "nozzle_length_in": 49.12693153252848,
+    "overall_length_in": 213.99999999999997,
+    "body_od_in": 57.0,
+    "oil_line_z_limit_in": 114.5
+  },
+  "circuit": {
+    "architecture": "hot-tank dry-sump",
+    "oil": "MIL-PRF-23699 HTS (ETO 2197 / Mobil Jet 387)",
+    "supply_gpm": "12-18",
+    "supply_psig": "45-60",
+    "scavenge": "4-element bank, ~3x supply",
+    "tank_gal": 7.5
+  },
+  "sumps_placeholder": {
+    "front": {
+      "label": "No. 1 front sump",
+      "bearing": "split-inner-ring angular-contact ball thrust (placeholder)",
+      "z_feed": 6.4,
+      "z_scav": 7.0,
+      "z_vent": 7.6,
+      "clock_feed": 5.45,
+      "clock_scav": 6.0,
+      "clock_vent": 6.55
+    },
+    "mid": {
+      "label": "No. 2 mid sump",
+      "bearing": "cylindrical roller with squeeze-film damper (placeholder)",
+      "z_feed": 81.5,
+      "z_scav": 83.0,
+      "z_vent": 84.5,
+      "clock_feed": 5.45,
+      "clock_scav": 6.0,
+      "clock_vent": 6.55
+    },
+    "aft": {
+      "label": "No. 3 aft sump",
+      "bearing": "cylindrical roller with squeeze-film damper (placeholder)",
+      "z_feed": 110.6,
+      "z_scav": 112.0,
+      "z_vent": 113.2,
+      "clock_feed": 5.45,
+      "clock_scav": 6.0,
+      "clock_vent": 6.55
+    }
+  },
+  "casing_ports": [
+    {
+      "name": "No. 1 front sump feed",
+      "z_in": 6.4,
+      "clock": 5.45,
+      "hole_d_in": 0.5,
+      "boss_od_in": 1.3,
+      "boss_h_in": 0.45,
+      "fitting": "AN-8",
+      "r_outer_in": 28.5
+    },
+    {
+      "name": "No. 1 front sump scavenge",
+      "z_in": 7.0,
+      "clock": 6.0,
+      "hole_d_in": 0.63,
+      "boss_od_in": 1.5,
+      "boss_h_in": 0.5,
+      "fitting": "AN-10",
+      "r_outer_in": 28.5
+    },
+    {
+      "name": "No. 1 front sump vent",
+      "z_in": 7.6,
+      "clock": 6.55,
+      "hole_d_in": 0.38,
+      "boss_od_in": 1.15,
+      "boss_h_in": 0.4,
+      "fitting": "AN-6",
+      "r_outer_in": 28.5
+    },
+    {
+      "name": "No. 2 mid sump feed",
+      "z_in": 81.5,
+      "clock": 5.45,
+      "hole_d_in": 0.5,
+      "boss_od_in": 1.3,
+      "boss_h_in": 0.45,
+      "fitting": "AN-8",
+      "r_outer_in": 28.5
+    },
+    {
+      "name": "No. 2 mid sump scavenge",
+      "z_in": 83.0,
+      "clock": 6.0,
+      "hole_d_in": 0.63,
+      "boss_od_in": 1.5,
+      "boss_h_in": 0.5,
+      "fitting": "AN-10",
+      "r_outer_in": 28.5
+    },
+    {
+      "name": "No. 2 mid sump vent",
+      "z_in": 84.5,
+      "clock": 6.55,
+      "hole_d_in": 0.38,
+      "boss_od_in": 1.15,
+      "boss_h_in": 0.4,
+      "fitting": "AN-6",
+      "r_outer_in": 28.5
+    },
+    {
+      "name": "No. 3 aft sump feed",
+      "z_in": 110.6,
+      "clock": 5.45,
+      "hole_d_in": 0.5,
+      "boss_od_in": 1.3,
+      "boss_h_in": 0.45,
+      "fitting": "AN-8",
+      "r_outer_in": 27.466
+    },
+    {
+      "name": "No. 3 aft sump scavenge",
+      "z_in": 112.0,
+      "clock": 6.0,
+      "hole_d_in": 0.63,
+      "boss_od_in": 1.5,
+      "boss_h_in": 0.5,
+      "fitting": "AN-10",
+      "r_outer_in": 26.117
+    },
+    {
+      "name": "No. 3 aft sump vent",
+      "z_in": 113.2,
+      "clock": 6.55,
+      "hole_d_in": 0.38,
+      "boss_od_in": 1.15,
+      "boss_h_in": 0.4,
+      "fitting": "AN-6",
+      "r_outer_in": 24.96
+    },
+    {
+      "name": "tower-shaft penetration pad",
+      "z_in": 18.5,
+      "clock": 6.0,
+      "hole_d_in": 4.0,
+      "boss_od_in": 6.5,
+      "boss_h_in": 0.55,
+      "fitting": "4.00 in ID drive bore",
+      "r_outer_in": 28.5
+    }
+  ],
+  "parts": {
+    "oil_tank": {
+      "capacity_gal": 7.5,
+      "usable_gal_approx": 6.3,
+      "inner_diameter_in": 8.5,
+      "outer_diameter_in": 8.66,
+      "wall_in": 0.08,
+      "head_thickness_in": 0.125,
+      "internal_length_in": 30.531,
+      "overall_length_in": 30.781,
+      "material": "welded 321/347 stainless, conformal hot tank",
+      "files": {
+        "step": "cad/oil/oil_tank.step",
+        "stl": "cad/oil/oil_tank.stl",
+        "step_mb": 0.086,
+        "stl_mb": 0.086,
+        "bbox_in": {
+          "xmin": 11.72306313817977,
+          "xmax": 21.02132859521342,
+          "ymin": -34.85045268515474,
+          "ymax": -24.83655224282475,
+          "zmin": 34.98352303880024,
+          "zmax": 65.79779199585262,
+          "dx": 9.298265457033647,
+          "dy": 10.013900442329993,
+          "dz": 30.81426895705238
+        }
+      },
+      "mount": {
+        "clock": 5.05,
+        "z0_in": 35.0,
+        "center_r_in": 33.93
+      }
+    },
+    "pressure_pump": {
+      "type": "gear/gerotor pressure stage with internal PRV",
+      "flow_gpm": "12-18 (nominal 15)",
+      "pressure_psig": "45-60 regulated",
+      "envelope_in": [
+        4.2,
+        3.6,
+        5.4
+      ],
+      "inlet": "AN-16",
+      "outlet": "AN-12",
+      "files": {
+        "step": "cad/oil/oil_pressure_pump.step",
+        "stl": "cad/oil/oil_pressure_pump.stl",
+        "step_mb": 0.045,
+        "stl_mb": 0.02,
+        "bbox_in": {
+          "xmin": 0.29764070887986915,
+          "xmax": 6.101826548852974,
+          "ymin": -35.08000000393701,
+          "ymax": -30.377336284727203,
+          "zmin": 27.69999999606299,
+          "zmax": 33.50000000393702,
+          "dx": 5.804185839973105,
+          "dy": 4.7026637192098,
+          "dz": 5.800000007874028
+        }
+      }
+    },
+    "scavenge_pump_bank": {
+      "type": "4-element gear/gerotor scavenge bank",
+      "elements": [
+        "sump 1",
+        "sump 2",
+        "sump 3",
+        "AGB"
+      ],
+      "capacity": "~3x supply, 36-54 GPM total",
+      "envelope_in": [
+        4.4,
+        3.8,
+        9.2
+      ],
+      "inlets": "4x AN-10",
+      "outlet": "AN-12",
+      "files": {
+        "step": "cad/oil/oil_scavenge_pump_bank.step",
+        "stl": "cad/oil/oil_scavenge_pump_bank.stl",
+        "step_mb": 0.05,
+        "stl_mb": 0.037,
+        "bbox_in": {
+          "xmin": -6.051522124700314,
+          "xmax": -0.0981734511470274,
+          "ymin": -35.180000003937,
+          "ymax": -30.579999996062984,
+          "zmin": 5.299999996062988,
+          "zmax": 14.900000003937013,
+          "dx": 5.953348673553287,
+          "dy": 4.600000007874019,
+          "dz": 9.600000007874025
+        }
+      }
+    },
+    "filter": {
+      "rating": "10-15 um absolute, beta10 >= 75",
+      "housing_od_in": 4.5,
+      "housing_length_in": 9.0,
+      "bypass": "automatic bypass ~40-50 psid, dP impending switch 25-30 psid",
+      "ports": "AN-12 in/out",
+      "files": {
+        "step": "cad/oil/oil_filter.step",
+        "stl": "cad/oil/oil_filter.stl",
+        "step_mb": 0.051,
+        "stl_mb": 0.05,
+        "bbox_in": {
+          "xmin": -16.64207942735675,
+          "xmax": -10.738426329650807,
+          "ymin": -31.111130145100095,
+          "ymax": -25.900137061660693,
+          "zmin": 29.491438065133213,
+          "zmax": 40.00207498066489,
+          "dx": 5.903653097705944,
+          "dy": 5.210993083439402,
+          "dz": 10.510636915531673
+        }
+      },
+      "mount": {
+        "clock": 6.85,
+        "z0_in": 29.5
+      }
+    },
+    "fcoc": {
+      "type": "fuel-cooled oil cooler, brazed stainless shell",
+      "heat_rejection": "1,500-2,800 BTU/min (nominal 2,200)",
+      "shell_od_in": 5.0,
+      "length_in": 14.0,
+      "oil_ports": "AN-12",
+      "fuel_ports": "AN-16",
+      "bypass": "oil-side thermal and dP bypass, ~110-130 F / ~40 psid",
+      "files": {
+        "step": "cad/oil/oil_fcoc.step",
+        "stl": "cad/oil/oil_fcoc.stl",
+        "step_mb": 0.105,
+        "stl_mb": 0.061,
+        "bbox_in": {
+          "xmin": -21.82517530681461,
+          "xmax": -15.217792588069434,
+          "ymin": -30.948926371876937,
+          "ymax": -24.23933449368842,
+          "zmin": 43.29817345114703,
+          "zmax": 58.701826548852964,
+          "dx": 6.607382718745178,
+          "dy": 6.709591878188517,
+          "dz": 15.40365309770593
+        }
+      },
+      "mount": {
+        "clock": 7.15,
+        "z0_in": 44.0
+      }
+    },
+    "manifold": {
+      "role": "supply distribution downstream of FCOC",
+      "envelope_in": [
+        8.0,
+        2.2,
+        2.4
+      ],
+      "inlet": "AN-12",
+      "outlets": "4x AN-8 to sump 1, sump 2, sump 3, AGB",
+      "split": "~30% sump 1, ~25% sump 2, ~30% sump 3, ~15% AGB",
+      "sensors": "supply pressure and temperature",
+      "files": {
+        "step": "cad/oil/oil_manifold.step",
+        "stl": "cad/oil/oil_manifold.stl",
+        "step_mb": 0.055,
+        "stl_mb": 0.044,
+        "bbox_in": {
+          "xmin": -7.921303217496705,
+          "xmax": 0.7805233352932887,
+          "ymin": -32.382492077890475,
+          "ymax": -29.250208888871498,
+          "zmin": 39.49999999606298,
+          "zmax": 41.90000000393702,
+          "dx": 8.701826552789994,
+          "dy": 3.132283189018978,
+          "dz": 2.4000000078740413
+        }
+      },
+      "mount": {
+        "clock": 6.2,
+        "z_in": 40.7
+      }
+    },
+    "separator": {
+      "type": "static cyclone air-oil separator with breather pressurizing valve",
+      "od_in": 5.5,
+      "height_in": 11.0,
+      "backpressure_psig": "5-10",
+      "inlet": "AN-12 combined scavenge + vent bus",
+      "oil_return": "AN-12 to tank",
+      "vent": "AN-8 overboard",
+      "files": {
+        "step": "cad/oil/oil_separator.step",
+        "stl": "cad/oil/oil_separator.stl",
+        "step_mb": 0.037,
+        "stl_mb": 0.05,
+        "bbox_in": {
+          "xmin": 20.823323726805558,
+          "xmax": 27.135614859843244,
+          "ymin": -24.707948472755266,
+          "ymax": -19.18701930438584,
+          "zmin": 28.298173451147026,
+          "zmax": 41.90323451055902,
+          "dx": 6.312291133037688,
+          "dy": 5.52092916836943,
+          "dz": 13.605061059411993
+        }
+      },
+      "mount": {
+        "clock": 4.4,
+        "z0_in": 29.0
+      }
+    },
+    "accessory_gearbox": {
+      "location": "6 o'clock, Z 15.25-27.75 in",
+      "housing_in": [
+        12.0,
+        7.5,
+        12.5
+      ],
+      "tower_shaft_pad_od_in": 6.5,
+      "tower_shaft_bore_id_in": 4.0,
+      "pads": [
+        "pressure pump",
+        "scavenge bank",
+        "fuel pump",
+        "starter/generator"
+      ],
+      "drive": "radial tower shaft from the single main shaft aft of sump 1",
+      "files": {
+        "step": "cad/oil/accessory_gearbox.step",
+        "stl": "cad/oil/accessory_gearbox.stl",
+        "step_mb": 0.123,
+        "stl_mb": 0.016,
+        "bbox_in": {
+          "xmin": -6.3250000039370144,
+          "xmax": 7.950000003937013,
+          "ymin": -37.05000000393701,
+          "ymax": -28.979999996062983,
+          "zmin": 14.299999996062981,
+          "zmax": 28.025000003937013,
+          "dx": 14.275000007874029,
+          "dy": 8.070000007874025,
+          "dz": 13.725000007874032
+        }
+      }
+    },
+    "oil_lines": {
+      "files": {
+        "step": "cad/oil/oil_lines.step",
+        "stl": "cad/oil/oil_lines.stl",
+        "step_mb": 1.267,
+        "stl_mb": 5.09,
+        "bbox_in": {
+          "xmin": -19.816313545666514,
+          "xmax": 27.918131085897745,
+          "ymin": -37.80101686968718,
+          "ymax": -20.030910416197592,
+          "zmin": 6.101072076951277,
+          "zmax": 113.42419594327079,
+          "dx": 47.73444463156426,
+          "dy": 17.77010645348959,
+          "dz": 107.3231238663195
+        }
+      },
+      "runs": [
+        {
+          "name": "tank gravity feed",
+          "circuit": "feed",
+          "fitting": "AN-16",
+          "od_in": 1.0,
+          "zmin_in": 26.6,
+          "zmax_in": 37.2,
+          "points": 4
+        },
+        {
+          "name": "pressure pump to filter",
+          "circuit": "feed",
+          "fitting": "AN-12",
+          "od_in": 0.75,
+          "zmin_in": 29.6,
+          "zmax_in": 31.1,
+          "points": 4
+        },
+        {
+          "name": "filter to FCOC",
+          "circuit": "feed",
+          "fitting": "AN-12",
+          "od_in": 0.75,
+          "zmin_in": 36.9,
+          "zmax_in": 44.0,
+          "points": 4
+        },
+        {
+          "name": "FCOC to manifold",
+          "circuit": "feed",
+          "fitting": "AN-12",
+          "od_in": 0.75,
+          "zmin_in": 40.7,
+          "zmax_in": 59.0,
+          "points": 4
+        },
+        {
+          "name": "sump 1 feed",
+          "circuit": "feed",
+          "fitting": "AN-8",
+          "od_in": 0.5,
+          "zmin_in": 6.4,
+          "zmax_in": 40.7,
+          "points": 10
+        },
+        {
+          "name": "sump 2 feed",
+          "circuit": "feed",
+          "fitting": "AN-8",
+          "od_in": 0.5,
+          "zmin_in": 41.1,
+          "zmax_in": 81.5,
+          "points": 11
+        },
+        {
+          "name": "sump 3 feed",
+          "circuit": "feed",
+          "fitting": "AN-8",
+          "od_in": 0.5,
+          "zmin_in": 41.5,
+          "zmax_in": 110.6,
+          "points": 15
+        },
+        {
+          "name": "AGB feed",
+          "circuit": "feed",
+          "fitting": "AN-8",
+          "od_in": 0.5,
+          "zmin_in": 21.5,
+          "zmax_in": 40.7,
+          "points": 4
+        },
+        {
+          "name": "sump 1 scavenge",
+          "circuit": "scavenge",
+          "fitting": "AN-10",
+          "od_in": 0.625,
+          "zmin_in": 7.0,
+          "zmax_in": 16.8,
+          "points": 6
+        },
+        {
+          "name": "sump 2 scavenge",
+          "circuit": "scavenge",
+          "fitting": "AN-10",
+          "od_in": 0.625,
+          "zmin_in": 16.5,
+          "zmax_in": 83.0,
+          "points": 13
+        },
+        {
+          "name": "sump 3 scavenge",
+          "circuit": "scavenge",
+          "fitting": "AN-10",
+          "od_in": 0.625,
+          "zmin_in": 16.5,
+          "zmax_in": 112.0,
+          "points": 18
+        },
+        {
+          "name": "AGB scavenge",
+          "circuit": "scavenge",
+          "fitting": "AN-10",
+          "od_in": 0.625,
+          "zmin_in": 17.4,
+          "zmax_in": 21.5,
+          "points": 3
+        },
+        {
+          "name": "scavenge bank to separator",
+          "circuit": "scavenge",
+          "fitting": "AN-12",
+          "od_in": 0.75,
+          "zmin_in": 10.3,
+          "zmax_in": 36.2,
+          "points": 5
+        },
+        {
+          "name": "separator oil return to tank",
+          "circuit": "scavenge",
+          "fitting": "AN-12",
+          "od_in": 0.75,
+          "zmin_in": 27.4,
+          "zmax_in": 63.4,
+          "points": 5
+        },
+        {
+          "name": "sump 1 vent",
+          "circuit": "vent",
+          "fitting": "AN-6",
+          "od_in": 0.375,
+          "zmin_in": 7.6,
+          "zmax_in": 37.0,
+          "points": 13
+        },
+        {
+          "name": "sump 2 vent",
+          "circuit": "vent",
+          "fitting": "AN-6",
+          "od_in": 0.375,
+          "zmin_in": 36.0,
+          "zmax_in": 84.5,
+          "points": 16
+        },
+        {
+          "name": "sump 3 vent",
+          "circuit": "vent",
+          "fitting": "AN-6",
+          "od_in": 0.375,
+          "zmin_in": 36.0,
+          "zmax_in": 113.2,
+          "points": 22
+        },
+        {
+          "name": "overboard breather vent",
+          "circuit": "vent",
+          "fitting": "AN-8",
+          "od_in": 0.5,
+          "zmin_in": 12.0,
+          "zmax_in": 42.0,
+          "points": 5
+        }
+      ]
+    },
+    "casing_oil_ports": {
+      "files": {
+        "step": "cad/casing_oil_ports.step",
+        "stl": "cad/casing_oil_ports.stl",
+        "step_mb": 4.054,
+        "stl_mb": 0.722,
+        "bbox_in": {
+          "xmin": -30.365110386661712,
+          "xmax": 30.365110386661712,
+          "ymin": -30.365110386661712,
+          "ymax": 30.365110386661712,
+          "zmin": -0.20507127798803299,
+          "zmax": 164.98532487771087,
+          "dx": 60.730220773323424,
+          "dy": 60.730220773323424,
+          "dz": 165.1903961556989
+        }
+      },
+      "note": "original casing_bare.step unchanged"
+    },
+    "bleed_tube_keepout": {
+      "files": {
+        "step": "cad/oil/bleed_tube_keepout.step",
+        "stl": "cad/oil/bleed_tube_keepout.stl",
+        "step_mb": 0.349,
+        "stl_mb": 0.378,
+        "bbox_in": {
+          "xmin": -32.5042809685838,
+          "xmax": 32.5042809685838,
+          "ymin": -16.816780968583796,
+          "ymax": 16.816780968583803,
+          "zmin": 41.9957190314162,
+          "zmax": 114.53350505557309,
+          "dx": 65.0085619371676,
+          "dy": 33.6335619371676,
+          "dz": 72.53778602415689
+        }
+      },
+      "clocks": [
+        2.0,
+        3.0,
+        4.0,
+        8.0,
+        9.0,
+        10.0
+      ],
+      "od_in": 2.25,
+      "z_in": [
+        42.0,
+        114.0
+      ],
+      "note": "routing keep-out only; bleed tubes are not a designed part in this pass"
+    }
+  },
+  "assembly": {
+    "step": "cad/beethoven11_casing_nozzle_oil.step",
+    "step_mb": 7.914
+  },
+  "clearance_checks": [
+    {
+      "pair": "oil lines vs bare casing wall",
+      "min_distance_in": 0.244,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.08,
+      "status": "clear"
+    },
+    {
+      "pair": "oil lines vs revised casing",
+      "min_distance_in": 0.12,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.02,
+      "status": "clear"
+    },
+    {
+      "pair": "oil lines vs bleed keep-outs",
+      "min_distance_in": 4.3204,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.25,
+      "status": "clear"
+    },
+    {
+      "pair": "oil tank vs bleed keep-outs",
+      "min_distance_in": 12.3212,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.25,
+      "status": "clear"
+    },
+    {
+      "pair": "FCOC vs bleed keep-outs",
+      "min_distance_in": 10.3751,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.25,
+      "status": "clear"
+    },
+    {
+      "pair": "filter vs bleed keep-outs",
+      "min_distance_in": 15.4689,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.25,
+      "status": "clear"
+    },
+    {
+      "pair": "separator vs bleed keep-outs",
+      "min_distance_in": 3.4318,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.25,
+      "status": "clear"
+    },
+    {
+      "pair": "manifold vs bleed keep-outs",
+      "min_distance_in": 22.9905,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.25,
+      "status": "clear"
+    },
+    {
+      "pair": "AGB vs bleed keep-outs",
+      "min_distance_in": 27.8718,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.25,
+      "status": "clear"
+    },
+    {
+      "pair": "oil lines vs nozzle",
+      "min_distance_in": 51.4595,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.5,
+      "status": "clear"
+    },
+    {
+      "pair": "oil tank vs casing",
+      "min_distance_in": 0.48,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.2,
+      "status": "clear"
+    },
+    {
+      "pair": "AGB vs casing",
+      "min_distance_in": 0.0,
+      "intersection_mm3": 23649.3,
+      "required_clear_in": 0.0,
+      "status": "mount_contact",
+      "note": "AGB snout meets the tower-shaft pad on the revised casing. Clear of the bare casing wall by 0.48 in.",
+      "bare_casing_clear_in": 0.48
+    },
+    {
+      "pair": "FCOC vs casing",
+      "min_distance_in": 1.0,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.2,
+      "status": "clear"
+    },
+    {
+      "pair": "filter vs casing",
+      "min_distance_in": 0.7349,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.2,
+      "status": "clear"
+    },
+    {
+      "pair": "separator vs casing",
+      "min_distance_in": 0.4204,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.2,
+      "status": "clear"
+    },
+    {
+      "pair": "manifold vs casing",
+      "min_distance_in": 0.7513,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.1,
+      "status": "clear"
+    },
+    {
+      "pair": "pressure pump vs casing",
+      "min_distance_in": 2.0443,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.2,
+      "status": "clear"
+    },
+    {
+      "pair": "scavenge bank vs casing",
+      "min_distance_in": 1.7058,
+      "intersection_mm3": 0.0,
+      "required_clear_in": 0.2,
+      "status": "clear"
+    }
+  ],
+  "left_for_shaft_sump_phase": [
+    "main shaft and rotor dynamics",
+    "bearing bores and internal sump cavities",
+    "sump seals, buffer-air bosses, and hollow struts",
+    "oil jets and last-chance screens",
+    "final tower-shaft bevel geometry"
+  ]
+}
